@@ -12,7 +12,7 @@
     },
     "license": "GPL-3.0-only",
     "author": "Jonathan Voss",
-    "main": "index.js",
+    "main": "main.js",
     "type": "module",
     "engines": {
         "node": ">= 24.11 < 25"
